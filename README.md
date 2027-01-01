@@ -1,5 +1,7 @@
 # [PC Remaster / Android / 13 PC] Quistis v1.179 — FF8 patch editor & usage guide
 
+**Download: [Releases](https://github.com/albertzhao2737-rgb/Quistis/releases)**
+
 Hi everyone,
 
 Quistis is a single-file Windows patch editor for FINAL FANTASY VIII. It applies documented, byte-validated patches to the game files, with automatic backup and one-click revert. **v1.179 (2027-01-01)** is the current build.
