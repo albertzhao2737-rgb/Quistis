@@ -127,3 +127,9 @@ Quistis.exe --13-speed-revert "FF8_EN.exe"
 - Author: J·Z. Thanks to the Qhimm community and to the authors of the Battle Mechanics FAQ, Doomtrain, Carbuncle and the FF8 Modding Wiki.
 - For use with a legally owned copy of the game. No game files or copyrighted assets are included. This tool does not circumvent any DRM.
 - Feedback / bug reports welcome — please mention your game version (19 PC / 19 Android / 13 PC), the file and what you did.
+
+---
+
+## License
+
+Apache License 2.0 — see [LICENSE](LICENSE).
