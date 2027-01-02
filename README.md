@@ -130,6 +130,12 @@ Quistis.exe --13-speed-revert "FF8_EN.exe"
 
 ---
 
+## Support / Links
+
+- Bilibili: [space.bilibili.com/21594](https://space.bilibili.com/21594)
+
+---
+
 ## License
 
 Apache License 2.0 — see [LICENSE](LICENSE).
