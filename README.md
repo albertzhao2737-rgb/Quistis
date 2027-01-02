@@ -133,6 +133,7 @@ Quistis.exe --13-speed-revert "FF8_EN.exe"
 ## Support / Links
 
 - Bilibili: [space.bilibili.com/21594](https://space.bilibili.com/21594)
+- Patreon: [patreon.com/c/Jessica_zhao](https://www.patreon.com/c/Jessica_zhao)
 
 ---
 
