@@ -1,10 +1,10 @@
-# [PC Remaster / Android / 13 PC] Quistis v1.179 — FF8 patch editor & usage guide
+# [PC Remaster / Android / 13 PC] Quistis v1.180 — FF8 patch editor & usage guide
 
 **Download: [Releases](https://github.com/albertzhao2737-rgb/Quistis/releases)**
 
 Hi everyone,
 
-Quistis is a single-file Windows patch editor for FINAL FANTASY VIII. It applies documented, byte-validated patches to the game files, with automatic backup and one-click revert. **v1.179 (2027-01-01)** is the current build.
+Quistis is a single-file Windows patch editor for FINAL FANTASY VIII. It applies documented, byte-validated patches to the game files, with automatic backup and one-click revert. **v1.180 (2027-01-02)** is the current build.
 
 It is not a game-file mod by itself: it edits your own copy of the game, checks every site against the expected original bytes first, and refuses (rather than corrupts) when the target is a version it does not know.
 
@@ -116,6 +116,7 @@ Quistis.exe --13-speed-revert "FF8_EN.exe"
 - **v1.157–v1.172** — 19 PC speed patch rebuilt with base B / boost K; 19 Android a_speed19: CG 3x (video + character sync), card logic, countdown compensation; calibration passes.
 - **v1.173** — GF Boost: four adjustable values (start / cap / danger reset / per-press gain) on all three platforms.
 - **v1.174–v1.179** — 13 PC **speed13**: F1 hotkey B/K; CG/Bink gate (3x off = CG 1×, on = CG + characters K×); elapsed-time scaling for a stable pacer; `.spd13` section made RWX (fix for the access violation when the section was read-only).
+- **v1.180** — element formula (all three platforms): fixed the magic percent guard that compared the attacker battle slot (`0x1D27AD8`) instead of the command type (`0x1D27AD9`). It made the 4th enemy in a 4-enemy battle (slot 6) deal 0 with elemental magic (status effects still landed); party slots 0/1 with a 0% magic override were also mis-evaluated. Android action-id offset adjusted (`#0x1c` → `#0x1b`). Emulator tests now write command type and attacker slot separately; no other element-formula bugs found.
 - **v1.147–v1.156** — new element damage formula on all three platforms; Cover wearer-only + heal protection; attack-flag rework.
 - **v1.145–v1.146** — 13 PC auto-potion takeover + status/GF timer init following K + ATB multiplier override.
 - **v1.128–v1.144** — 19 PC auto-potion (smart nearest heal) + K-timers; 19 Android auto-potion / K-timers; UI: two-pane layout, column-first flow with horizontal scroll.
